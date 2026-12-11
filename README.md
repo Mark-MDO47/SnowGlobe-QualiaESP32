@@ -101,7 +101,7 @@ Here is a list of the software, both used in the 2.1 and 2.8 ornaments and used 
 ## Software Starting Point - qualia_paint.py and tablegen.py
 [Top](#snowglobe\-qualiaesp32 "Top")<br>
 
-**UPDATE - NO LONGER NEEDED FOR the 2.1 inch and 2.8 inch displays - see CircleCapture.py**
+**UPDATE - tablegen NO LONGER NEEDED FOR the 2.1 inch and 2.8 inch displays - see CircleCapture.py**
 
 The origin for **mdo_tablegen.py** (second stage of image processing after **CircleCapture.py**) is an Adafruit example called **tablegen.py**.<br>
 The origin for **mdo_2.1_round_ornament.py** and **mdo_2.8_round_ornament.py** (the code running in the 2.1 inch and 2.8 inch ornaments) is an Adafruit example call **qualia_paint.py**.
@@ -136,7 +136,7 @@ When I started on **mdo_qualia_paint.py** I used **mdo_tablegen.py** to read an 
 I modified **mdo_tablegen.py** to also create a **.bin** file that is a big-endian version of the data in raw binary. It now takes about 15 seconds to boot **mdo_qualia_paint.py** reading this **.bin** file.
 
 This **mdo_tablegen.py** will work for the Snow Globe project too. Maybe some minor changes...
-- Ha! see https://github.com/Mark-MDO47/SnowGlobe-QualiaESP32/tree/master/code_CircleDirector_CircleCapture
+- Ha! Minor changes! see https://github.com/Mark-MDO47/SnowGlobe-QualiaESP32/tree/master/code_CircleDirector_CircleCapture
 
 ### Overall Organization
 [Top](#snowglobe\-qualiaesp32 "Top")<br>
@@ -165,8 +165,6 @@ The primary actions of **main()** are
 It still takes 15 seconds to load the **.bin**; I expected longer since we aren't cropping off 1/3 of the picture like mdo_qualia_paint. It takes 25 seconds from power-on but 15 seconds from storing program on USB drive. When looping with a 5 second delay for snow movement it takes 12 seconds, so it seems to take about 7 seconds to actually read .bin, display it, and start snow once the program is initialized.
 - This process shows as the snow holding still while reading .bin followed by a sweep across the screen replacing the background image, then appearance of snowflakes.
 
-Maybe I will make a later version **mdo_x.x_round_ornament** not write all the pixels that are not actually on the round display to speed things up. From a visual standpoint, the snow stops moving momentarily and then the image wipes across in about 2 to 3 seconds. Seems to work fine.
-
 On the other hand, the snow movement is definitely jerky compared to the TFT-Gizmo version.
 
 ### Memory
@@ -176,17 +174,6 @@ One of the issues with the TFT-Gizmo version that I have not resolved is that if
 I create the python list (type []) for img_565 early on and keep it in scope so we don't fragment RAM by allocating/deallocating it over and over.
 - This retains the 16-bit pixel information of the current background image. That will be a handy thing to have around as we move the snow sprites around.
 - This seems to be working - no RAM crashes - see robustness test below.
-
-#### 01 - Test of Memory Usage Robustness
-[Top](#snowglobe\-qualiaesp32 "Top")<br>
-My hope is that by starting with this code which is closer to the metal, I can avoid the memory problems I had with the TFT-Gizmo version.
-- The problem with debugging the TFT-Gizmo version is my lack of background knowledge in the display routines used. I was just using a shotgun approach to debug it. Admittedly I did find some issues and got it to last through 5 background changes instead of 2, but eventually I just used the reboot option.
-
-With **mdo_qualia_paint** I had never noticed this issue. However, the background switches were manually invoked and I had never tested the limits to see if there was a latent problem.
-
-The file **01_RobustnessTest.py** (an early version of mdo_x.x_round_ornament.py) changes the background every 10 seconds. I ran it for 20 hours and it was still going without a problem.
-
-Now that the 2.1 inch version it is hanging on the tree with snow falling I have not yet seen any indication of a memory problem or other crashing issue. The 2.8 inch version was started after Christmas so no Christmas tree to hang it in yet. Gives me something to look forward to!
 
 ## Tools - CircleCapture.py and CircleDirector.py
 [Top](#snowglobe\-qualiaesp32 "Top")<br>
