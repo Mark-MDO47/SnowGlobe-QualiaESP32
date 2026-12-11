@@ -133,6 +133,7 @@ When I started on **mdo_qualia_paint.py** I used **mdo_tablegen.py** to read an 
 I modified **mdo_tablegen.py** to also create a **.bin** file that is a big-endian version of the data in raw binary. It now takes about 15 seconds to boot **mdo_qualia_paint.py** reading this **.bin** file.
 
 This **mdo_tablegen.py** will work for the Snow Globe project too. Maybe some minor changes...
+- Ha! see https://github.com/Mark-MDO47/SnowGlobe-QualiaESP32/tree/master/code_CircleDirector_CircleCapture
 
 ### Overall Organization
 [Top](#snowglobe\-qualiaesp32 "Top")<br>
