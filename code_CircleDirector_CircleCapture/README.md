@@ -124,6 +124,12 @@ This is optional, you can run CircleCapture from the python command line shown a
 
 However, making a *.exe produces a file that can be double-clicked to run. Also, it allows using **CircleDirector** to step **CircleCapture** through an entire directory.
 
+**SHORTCUT**
+Once your python and libraries are configured as described below, and if you are using **bash** for your command line interface, you can build the *.exe into the **CircleCapture.dist** directory using the following command:<br>
+```
+source build_dist.sh
+```
+
 ### Making the .exe Files
 [Top](#tools-\--circlecapturepy-and-circledirectorpy "Top")<br>
 Here are a few hints on turning CircleCapture.py into a stand-alone CircleCapture.exe and CircleDirector.py into CircleDirector.exe. There are several freeware methods to create a standalone *.exe from a python script. I used **Nuitka** and made Windows executables.
