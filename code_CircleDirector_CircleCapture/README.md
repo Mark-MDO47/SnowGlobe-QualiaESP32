@@ -138,7 +138,7 @@ Here are a few hints on turning CircleCapture.py into a stand-alone CircleCaptur
 
 When creating executables for these tools, take a look at the license file below which should be included with the compressed executable when it is given to anyone. I don't think it is difficult to comply with, at least in my case.
 - https://github.com/Mark-MDO47/SnowGlobe-QualiaESP32/blob/master/THIRD-PARTY-NOTICES.txt
-- As explained to me by **Gemini 4 Hydrogen**, all the libraries included are compatible with the MIT license used in this repository if we compile with **Niutka** using **--mode=standalone** and include the THIRD-PARTY-NOTICES.txt with the distributed tools. See TLDR below for more details.
+- As explained to me by **Gemini 4 Hydrogen**, all the libraries included are compatible with the MIT license used in this repository if we compile with **Nuitka** using **--mode=standalone** and include the THIRD-PARTY-NOTICES.txt with the distributed tools. See TLDR below for more details.
 
 **TLDR** Need to include the libheif license/copyright text with your distribution and keep libheif dynamically linked (which Nuitka does automatically by placing the .dll / .so / .dylib files inside your standalone distribution folder). Note: Avoid Nuitka's --onefile mode if you want strict textbook LGPL compliance, as --standalone keeps the shared libraries separate and replaceable by the user.
 
