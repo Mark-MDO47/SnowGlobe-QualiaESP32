@@ -1,21 +1,21 @@
 # SnowGlobe-QualiaESP32
 
 I decided to make a bigger version of the TFT-Gizmo Snow Globe.
-- https://github.com/Mark-MDO47/SnowGlobe-TFT-Gizmo
+- https://github.com/Mark-MDO47/SnowGlobe-QualiaESP32
 - **GO BIG** uses the round 2.1" 480x480 TFT display. I used the touchscreen version since that was what I had in the spare parts bin.
 - **GO BIGGER** uses the round 2.8" 480x480 TFT display. This one is not a touchscreen version since in this application we cannot touch the screen. Also it uses a different display controller than the 2.1" so requires a slightly different program.
 
 | 2.1 display on the table | 2.8 display on table | 2.1 display on the tree |
 | --- | --- | --- |
-| <img src="https://github.com/Mark-MDO47/SnowGlobe-TFT-Gizmo/blob/master/resources/images/GoBig_OnTable_smudged.jpg" width="300" alt="Go Big Snowglobe on table - smudged to protect the guilty"> | <img src="https://github.com/Mark-MDO47/SnowGlobe-TFT-Gizmo/blob/master/resources/images/GoBigger_OnTable.jpg" width="300" alt="Go Bigger 2.8 Snowglobe display on table"> | <img src="https://github.com/Mark-MDO47/SnowGlobe-TFT-Gizmo/blob/master/resources/images/GoBig_BarefootFormal_1020x768_smudge.png" width="300" alt="Go Big Snowglobe - smudged to protect the guilty"> |
+| <img src="https://github.com/Mark-MDO47/SnowGlobe-QualiaESP32/blob/master/resources/images/GoBig_OnTable_smudged.jpg" width="300" alt="Go Big Snowglobe on table - smudged to protect the guilty"> | <img src="https://github.com/Mark-MDO47/SnowGlobe-QualiaESP32/blob/master/resources/images/GoBigger_OnTable.jpg" width="300" alt="Go Bigger 2.8 Snowglobe display on table"> | <img src="https://github.com/Mark-MDO47/SnowGlobe-QualiaESP32/blob/master/resources/images/GoBig_BarefootFormal_1020x768_smudge.png" width="300" alt="Go Big Snowglobe - smudged to protect the guilty"> |
 
 | Screen Comparison #1 | Screen Comparison #2  |
 | --- | --- |
-| <img src="https://github.com/Mark-MDO47/SnowGlobe-TFT-Gizmo/blob/master/resources/images/ThreeDisplays2.jpg" width="400" alt="All three displays fireplace scene"> | <img src="https://github.com/Mark-MDO47/SnowGlobe-TFT-Gizmo/blob/master/resources/images/ThreeDisplays3.jpg" width="400" alt="All 3 displays Popular Electronics"> |
+| <img src="https://github.com/Mark-MDO47/SnowGlobe-QualiaESP32/blob/master/resources/images/ThreeDisplays2.jpg" width="400" alt="All three displays fireplace scene"> | <img src="https://github.com/Mark-MDO47/SnowGlobe-QualiaESP32/blob/master/resources/images/ThreeDisplays3.jpg" width="400" alt="All 3 displays Popular Electronics"> |
 
 | 2.8" ornament mount #1 | 2.8" ornament mount #2  | 2.8" ornament mount #3 |
 | --- | --- | --- |
-| <img src="https://github.com/Mark-MDO47/SnowGlobe-TFT-Gizmo/blob/master/resources/images/OrnamentStand_2.8_03.jpg" width="400" alt="3D printed stand"> | <img src="https://github.com/Mark-MDO47/SnowGlobe-TFT-Gizmo/blob/master/resources/images/OrnamentStand_2.8_04.jpg" width="400" alt="3D printed mount"> | <img src="https://github.com/Mark-MDO47/SnowGlobe-TFT-Gizmo/blob/master/resources/images/OrnamentStand_2.8_05.jpg" width="400" alt="3D printed mount"> |
+| <img src="https://github.com/Mark-MDO47/SnowGlobe-QualiaESP32/blob/master/resources/images/OrnamentStand_2.8_03.jpg" width="400" alt="3D printed stand"> | <img src="https://github.com/Mark-MDO47/SnowGlobe-QualiaESP32/blob/master/resources/images/OrnamentStand_2.8_04.jpg" width="400" alt="3D printed mount"> | <img src="https://github.com/Mark-MDO47/SnowGlobe-QualiaESP32/blob/master/resources/images/OrnamentStand_2.8_05.jpg" width="400" alt="3D printed mount"> |
 
 **Table Of Contents**
 * [Top](#snowglobe\-qualiaesp32 "Top")
@@ -63,7 +63,7 @@ The Qualia board supports four #2.5 screws; it is designed for a screw length of
 
 | 2.8" ornament mount orientation | 2.8" ornament mount strenghtening  | 2.8" ornament mount close-up |
 | --- | --- | --- |
-| <img src="https://github.com/Mark-MDO47/SnowGlobe-TFT-Gizmo/blob/master/resources/images/OrnamentMount_Orientation_small.jpg" width="400" alt="3D printed mount orientation"> | <img src="https://github.com/Mark-MDO47/SnowGlobe-TFT-Gizmo/blob/master/resources/images/OrnamentMount_Strengthening_small.jpg" width="400" alt="3D printed mount strengthening"> | <img src="https://github.com/Mark-MDO47/SnowGlobe-TFT-Gizmo/blob/master/resources/images/OrnamentMount_small.jpg" width="400" alt="3D printed mount close-up"> |
+| <img src="https://github.com/Mark-MDO47/SnowGlobe-QualiaESP32/blob/master/resources/images/OrnamentMount_Orientation_small.jpg" width="400" alt="3D printed mount orientation"> | <img src="https://github.com/Mark-MDO47/SnowGlobe-QualiaESP32/blob/master/resources/images/OrnamentMount_Strengthening_small.jpg" width="400" alt="3D printed mount strengthening"> | <img src="https://github.com/Mark-MDO47/SnowGlobe-QualiaESP32/blob/master/resources/images/OrnamentMount_small.jpg" width="400" alt="3D printed mount close-up"> |
 
 #### Entrance for USB Cable in Plastic Globe
 [Top](#snowglobe\-qualiaesp32 "Top")<br>
@@ -81,7 +81,7 @@ I put together some scrap wood and made a jig to hold the globe in position when
 
 | Top View | Side View  |
 | --- | --- |
-| <img src="https://github.com/Mark-MDO47/SnowGlobe-TFT-Gizmo/blob/master/resources/images/SnowGlobeJig_Top.jpg" width="400" alt="Plastic Globe Jig Top View"> | <img src="https://github.com/Mark-MDO47/SnowGlobe-TFT-Gizmo/blob/master/resources/images/SnowGlobeJig_Side.jpg" width="400" alt="Plastic Globe Jig Side View"> |
+| <img src="https://github.com/Mark-MDO47/SnowGlobe-QualiaESP32/blob/master/resources/images/SnowGlobeJig_Top.jpg" width="400" alt="Plastic Globe Jig Top View"> | <img src="https://github.com/Mark-MDO47/SnowGlobe-QualiaESP32/blob/master/resources/images/SnowGlobeJig_Side.jpg" width="400" alt="Plastic Globe Jig Side View"> |
 
 ## Software Parts List
 [Top](#snowglobe\-qualiaesp32 "Top")<br>
@@ -89,11 +89,11 @@ Here is a list of the software, both used in the 2.1 and 2.8 ornaments and used 
 
 | Name | Description | Where |
 | --- | --- | --- |
-| Factory Reset & Config | how to configure the Qualia ESP32-S3 for Circuit Python | https://github.com/Mark-MDO47/SnowGlobe-TFT-Gizmo/blob/master/GO_BIG.md#first-steps---factory-reset-and-install-circuit-python |
-| code.py | the code that runs in the ornament for 2.1 and 2.8 displays | - https://github.com/Mark-MDO47/SnowGlobe-TFT-Gizmo/blob/master/GO_BIG.md#software-starting-point---qualia_paintpy-and-tablegenpy<br> - https://github.com/Mark-MDO47/SnowGlobe-TFT-Gizmo/blob/master/GO_BIG.md#overall-organization<br> - https://github.com/Mark-MDO47/SnowGlobe-TFT-Gizmo/tree/master/code_GO_BIG_2.1<br> - https://github.com/Mark-MDO47/SnowGlobe-TFT-Gizmo/tree/master/code_GO_BIG_2.8 |
-| CircleCapture | utility to select and capture a square portion of an image for the round display | - https://github.com/Mark-MDO47/SnowGlobe-TFT-Gizmo/blob/master/GO_BIG.md#circlecapturepy<br>- https://github.com/Mark-MDO47/SnowGlobe-TFT-Gizmo/tree/master/code_CircleDirector_CircleCapture |
-| CircleDirector | utility to step CircleCapture through a directory of images | - https://github.com/Mark-MDO47/SnowGlobe-TFT-Gizmo/blob/master/GO_BIG.md#circleDirectorpy<br>- https://github.com/Mark-MDO47/SnowGlobe-TFT-Gizmo/tree/master/code_CircleDirector_CircleCapture |
-| mdo_tablegen | utility to read square image and converts to binary format - **NO LONGER NEEDED FOR the 2.1 inch and 2.8 inch displays - see CircleCapture.py** |  - https://github.com/Mark-MDO47/SnowGlobe-TFT-Gizmo/blob/master/GO_BIG.md#software-starting-point---qualia_paintpy-and-tablegenpy<br> - https://github.com/Mark-MDO47/SnowGlobe-TFT-Gizmo/blob/master/GO_BIG.md#image-file-format<br> - https://github.com/Mark-MDO47/SnowGlobe-TFT-Gizmo/tree/master/code_qualia_paint/mdo_tablegen_and_hextable |
+| Factory Reset & Config | how to configure the Qualia ESP32-S3 for Circuit Python | https://github.com/Mark-MDO47/SnowGlobe-QualiaESP32/blob/master/GO_BIG.md#first-steps---factory-reset-and-install-circuit-python |
+| code.py | the code that runs in the ornament for 2.1 and 2.8 displays | - https://github.com/Mark-MDO47/SnowGlobe-QualiaESP32/blob/master/GO_BIG.md#software-starting-point---qualia_paintpy-and-tablegenpy<br> - https://github.com/Mark-MDO47/SnowGlobe-QualiaESP32/blob/master/GO_BIG.md#overall-organization<br> - https://github.com/Mark-MDO47/SnowGlobe-QualiaESP32/tree/master/code_GO_BIG_2.1<br> - https://github.com/Mark-MDO47/SnowGlobe-QualiaESP32/tree/master/code_GO_BIG_2.8 |
+| CircleCapture | utility to select and capture a square portion of an image for the round display | - https://github.com/Mark-MDO47/SnowGlobe-QualiaESP32/blob/master/GO_BIG.md#circlecapturepy<br>- https://github.com/Mark-MDO47/SnowGlobe-QualiaESP32/tree/master/code_CircleDirector_CircleCapture |
+| CircleDirector | utility to step CircleCapture through a directory of images | - https://github.com/Mark-MDO47/SnowGlobe-QualiaESP32/blob/master/GO_BIG.md#circleDirectorpy<br>- https://github.com/Mark-MDO47/SnowGlobe-QualiaESP32/tree/master/code_CircleDirector_CircleCapture |
+| mdo_tablegen | utility to read square image and converts to binary format - **NO LONGER NEEDED FOR the 2.1 inch and 2.8 inch displays - see CircleCapture.py** |  - https://github.com/Mark-MDO47/SnowGlobe-QualiaESP32/blob/master/GO_BIG.md#software-starting-point---qualia_paintpy-and-tablegenpy<br> - https://github.com/Mark-MDO47/SnowGlobe-QualiaESP32/blob/master/GO_BIG.md#image-file-format<br> - https://github.com/Mark-MDO47/SnowGlobe-QualiaESP32/tree/master/code_qualia_paint/mdo_tablegen_and_hextable |
 
 ## Software Starting Point - qualia_paint.py and tablegen.py
 [Top](#snowglobe\-qualiaesp32 "Top")<br>
@@ -193,10 +193,10 @@ Now that the 2.1 inch version it is hanging on the tree with snow falling I have
 Both of these can be compiled into *.exe files that can be run by double-clicking. I have done this for Windows files.
 
 You can read details about the installation, compilation, and usage of these tools (and also see the source code of the tools) here:
-- https://github.com/Mark-MDO47/SnowGlobe-TFT-Gizmo/tree/master/code_CircleDirector_CircleCapture
+- https://github.com/Mark-MDO47/SnowGlobe-QualiaESP32/tree/master/code_CircleDirector_CircleCapture
 
 Here is an image of **CircleCapture.py** in action<br>
-<img src="https://github.com/Mark-MDO47/SnowGlobe-TFT-Gizmo/blob/master/resources/images/circle_capture_robots.jpg" width="400" alt="Circle Selector window">
+<img src="https://github.com/Mark-MDO47/SnowGlobe-QualiaESP32/blob/master/resources/images/circle_capture_robots.jpg" width="400" alt="Circle Selector window">
 
 
 ## Hardware Parts List Go Big 2.1
