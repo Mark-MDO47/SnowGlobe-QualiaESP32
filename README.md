@@ -1,7 +1,10 @@
 # SnowGlobe-QualiaESP32
 
-I decided to make a bigger version of the TFT-Gizmo Snow Globe.
-- https://github.com/Mark-MDO47/SnowGlobe-QualiaESP32
+I decided to make a bigger version of the Circuit Playground TFT Gizmo Snow Globe by Carter Nelson
+- https://learn.adafruit.com/circuit-playground-tft-gizmo-snow-globe/
+- My version https://github.com/Mark-MDO47/SnowGlobe-TFT-Gizmo
+
+This bigger version uses the Adafruit Qualia ESP32-S3 and comes in two sizes
 - **GO BIG** uses the round 2.1" 480x480 TFT display. I used the touchscreen version since that was what I had in the spare parts bin.
 - **GO BIGGER** uses the round 2.8" 480x480 TFT display. This one is not a touchscreen version since in this application we cannot touch the screen. Also it uses a different display controller than the 2.1" so requires a slightly different program.
 
