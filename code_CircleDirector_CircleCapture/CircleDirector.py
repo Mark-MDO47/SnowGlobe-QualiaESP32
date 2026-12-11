@@ -1,6 +1,6 @@
 """
 CircleDirector.py - step CircleCapture.exe through a directory of images
-https://github.com/Mark-MDO47/SnowGlobe-TFT-Gizmo
+https://github.com/Mark-MDO47/SnowGlobe-QualiaESP32
 """
 
 import os
@@ -90,7 +90,7 @@ def main(argv_0):
         if -1 == text.lower().find("python"):
             messagebox.showerror(
                 title="ERROR: No Python in Path",
-                message="You selected %s but there is no python interpretter in your PATH.\nPlease search for above message in\nhttps://github.com/Mark-MDO47/SnowGlobe-TFT-Gizmo/blob/master/GO_BIG.md\nto see alternatives." % fname
+                message="You selected %s but there is no python interpretter in your PATH.\nPlease search for above message in\nhttps://github.com/Mark-MDO47/SnowGlobe-QualiaESP32/blob/master/README.md\nto see alternatives." % fname
             )
             keep_trying = False
     """

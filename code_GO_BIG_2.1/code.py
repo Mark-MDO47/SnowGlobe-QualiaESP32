@@ -5,7 +5,7 @@ Simple painting demo that works with on any touch display
 """
 
 # https://github.com/Mark-MDO47 2025-12-20
-# https://github.com/Mark-MDO47/SnowGlobe-TFT-Gizmo/blob/master/GO_BIG.md
+# https://github.com/Mark-MDO47/SnowGlobe-QualiaESP32/blob/master/README.md
 #
 # Re-organized to be a  snow-globe ornament
 #    used to be qualia_paint.py https://docs.circuitpython.org/projects/qualia/en/latest/examples.html
@@ -18,6 +18,8 @@ Simple painting demo that works with on any touch display
 # To make a Christmas ornament, modified again
 #    removed touch controls
 #    save img_565 (type list) in scope at all times so it doesn't fragment memory, also it is background image
+#    add color_region(), restore_region(), start_snow(), move_snow()
+#    update main() to auto-cycle through backgrounds and do the snow displays
 #
 
 
@@ -28,7 +30,7 @@ import io
 import os
 import time
 
-GC_TIME_TILL_NEXT_BG = 120            # time in seconds till load next background
+GC_TIME_TILL_NEXT_BG = 5              # time in seconds till load next background
 GC_SNOW_COLOR = 0xFFFF                # snow color
 GC_NUM_FLAKES = 70                    # total number of snowflakes
 GC_MAX_SIZE_FLAKE = 6                 # max size of square for pixels
@@ -92,7 +94,7 @@ def restore_region(bitmap, img_565, region, wd, ht):
     # end restore_region()
 
 ############################################################
-# start_snow(bitmap, wd, ht)
+# create_flake_region(bitmap, wd, ht)
 #    puts initial set of snowflakes onto background
 #
 # INPUTS:

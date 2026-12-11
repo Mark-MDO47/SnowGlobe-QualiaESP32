@@ -2,7 +2,7 @@
 """
 CircleCapture.py - capture a square portion of an image, displaying the
    inscribed circle, and resize to 480x480 *.png for use on SnowGlobe
-https://github.com/Mark-MDO47/SnowGlobe-TFT-Gizmo
+https://github.com/Mark-MDO47/SnowGlobe-QualiaESP32
 """
 
 import os
@@ -25,7 +25,7 @@ if INCLUDE_HEIF:
     register_heif_opener()
 
 # https://github.com/Mark-MDO47 and ChatGPT using GPT 5.5 2026-06-16
-# https://github.com/Mark-MDO47/SnowGlobe-TFT-Gizmo/blob/master/GO_BIG.md
+# https://github.com/Mark-MDO47/SnowGlobe-QualiaESP32/README.md
 # Inputs: JPG / PNG / BMP / HEIC / HEIF
 # Outputs: 480x480 file in same directory as input named <original>_circle.png
 #          *.txt with metadata named <original>_circle.txt
@@ -305,7 +305,7 @@ def select_image_file(dir_history_fname):
 # also modified to do *.h files for above and *.bin files for efficient
 # loading of binary TFT images.
 #
-# Further modified by github.com/Mark-MDO47/SnowGlobe-TFT-Gizmo to
+# Further modified by github.com/Mark-MDO47/SnowGlobe-QualiaESP32 to
 # make just the binary output file callable from within
 #   .../code_CircleCapture/CircleCapture.py
 #
@@ -984,7 +984,7 @@ def main(image_path, no_intro):
     # root.withdraw() # hide the main window
 
     if not no_intro:
-        messagebox.showinfo(title="Intro", message="CircleCapture from https://github.com/Mark-MDO47/SnowGlobe-TFT-Gizmo\n\nLicense information in this directory under LICENSE and THIRD-PARTY-NOTICES.txt")
+        messagebox.showinfo(title="Intro", message="CircleCapture from https://github.com/Mark-MDO47/SnowGlobe-QualiaESP32\n\nLicense information in this directory under LICENSE and THIRD-PARTY-NOTICES.txt")
 
 
     need_image_file = True

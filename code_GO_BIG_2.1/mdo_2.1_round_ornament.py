@@ -5,7 +5,7 @@ Simple painting demo that works with on any touch display
 """
 
 # https://github.com/Mark-MDO47 2025-12-20
-# https://github.com/Mark-MDO47/SnowGlobe-TFT-Gizmo/blob/master/GO_BIG.md
+# https://github.com/Mark-MDO47/SnowGlobe-QualiaESP32/blob/master/README.md
 #
 # Re-organized to be a  snow-globe ornament
 #    used to be qualia_paint.py https://docs.circuitpython.org/projects/qualia/en/latest/examples.html
