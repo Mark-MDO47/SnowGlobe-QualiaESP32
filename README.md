@@ -34,7 +34,6 @@ This bigger version uses the Adafruit Qualia ESP32-S3 and comes in two sizes
   * [Overall Organization](#overall-organization "Overall Organization")
   * [Performance](#performance "Performance")
   * [Memory](#memory "Memory")
-    * [01 - Test of Memory Usage Robustness](#01-\--test-of-memory-usage-robustness "01 - Test of Memory Usage Robustness")
 * [Tools - CircleCapture.py and CircleDirector.py](#tools-\--circlecapturepy-and-circledirectorpy "Tools - CircleCapture.py and CircleDirector.py")
 * [Hardware Parts List Go Big 2.1](#hardware-parts-list-go-big-21 "Hardware Parts List Go Big 2.1")
 * [Hardware Parts List Go Bigger 2.8](#hardware-parts-list-go-bigger-28 "Hardware Parts List Go Bigger 2.8")

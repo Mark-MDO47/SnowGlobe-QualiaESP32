@@ -10,7 +10,8 @@
 Following are more complete descriptions of these utilities and how to prepare for their use, including generating stand-alone runnable versions.
 
 **Table Of Contents**
-* [Top](#tools-\--circlecapturepy-and-circledirectorpy "Top")
+* [Top](#tools-\--circlecapturepy-circledirectorpy-expand_picpy "Top")
+* [expand_pic.py](#expand_picpy "expand_pic.py")
 * [CircleCapture.py](#circlecapturepy "CircleCapture.py")
 * [Run CircleCapture.py and do not run CircleDirector.py](#run-circlecapturepy-and-do-not-run-circledirectorpy "Run CircleCapture.py and do not run CircleDirector.py")
 * [Install python for CircleCapture.py and CircleCapture.exe](#install-python-for-circlecapturepy-and-circlecaptureexe "Install python for CircleCapture.py and CircleCapture.exe")

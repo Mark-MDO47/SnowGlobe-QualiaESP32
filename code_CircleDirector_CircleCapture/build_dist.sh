@@ -5,8 +5,8 @@ echo "you typed '${line}'"
 
 if [[ "${line}" == "Yes" ]]; then
   # remove any old build traces
-  rm -Rf CircleCapture.build CircleCapture.dist CircleDirector.build CircleDirector.dist &> /def/null
-  rm -Rf expand_pic.build expand_pic.dist
+  rm -Rf CircleCapture.build CircleCapture.dist CircleDirector.build CircleDirector.dist &> /dev/null
+  rm -Rf expand_pic.build expand_pic.dist &> /dev/null
 
   # compile all python scripts for Windows in standalone, not onefile
   python -m nuitka --mode=standalone --enable-plugin=tk-inter --windows-console-mode=disable --assume-yes-for-downloads CircleDirector.py
