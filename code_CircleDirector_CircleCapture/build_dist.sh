@@ -6,13 +6,16 @@ echo "you typed '${line}'"
 if [[ "${line}" == "Yes" ]]; then
   # remove any old build traces
   rm -Rf CircleCapture.build CircleCapture.dist CircleDirector.build CircleDirector.dist &> /def/null
+  rm -Rf expand_pic.build expand_pic.dist
 
-  # compile both python scripts for Windows in standalone, not onefile
+  # compile all python scripts for Windows in standalone, not onefile
   python -m nuitka --mode=standalone --enable-plugin=tk-inter --windows-console-mode=disable --assume-yes-for-downloads CircleDirector.py
   python -m nuitka --mode=standalone --enable-plugin=tk-inter --windows-console-mode=disable --assume-yes-for-downloads CircleCapture.py
+  python -m nuitka --mode=standalone --assume-yes-for-downloads expand_pic.py
 
-  # copy CircleDirector.exe to CircleCapture.dist; they both use the same libraries
+  # copy CircleDirector.exe and expand_pic.exe to CircleCapture.dist; they all use the same libraries
   cp -p CircleDirector.dist/CircleDirector.exe CircleCapture.dist
+  cp -p expand_pic.dist/expand_pic.exe CircleCapture.dist
 
   # copy the license files, readme, and *.py
   cp -p ../LICENSE CircleCapture.dist
