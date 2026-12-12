@@ -1,9 +1,11 @@
 
-# Tools - CircleCapture.py and CircleDirector.py
+# Tools - CircleCapture.py CircleDirector.py expand_pic.py
 [Top](#go-big "Top")<br>
 **CircleCapture.py** is a utility to capture a square/circle portion of one image into a *.bin file for display on the 2.1 or 2.8 inch round display.
 
 **CircleDirector.py** is a utility that steps CircleCapture through an entire directory of image files.
+
+**expand_pic.py** is a utility to add a black border around an image. Sometimes the desired part of the image is near one side, or the complete rectangular image is desired. Adding a black border allows **CircleCapture.py** to select the portion you desire.
 
 Following are more complete descriptions of these utilities and how to prepare for their use, including generating stand-alone runnable versions.
 
@@ -18,6 +20,30 @@ Following are more complete descriptions of these utilities and how to prepare f
   * [Making the .exe Files](#making-the-exe-files "Making the .exe Files")
   * [Packaging the .exe Files - Nuitka](#packaging-the-exe-files-\--nuitka "Packaging the .exe Files - Nuitka")
 * [Run CircleDirector.exe and CircleCapture.exe](#run-circledirectorexe-and-circlecaptureexe "Run CircleDirector.exe and CircleCapture.exe")
+
+## expand_pic.py
+[Top](#tools-\--circlecapturepy-and-circledirectorpy "Top")<br>
+This simple command line tool adds a black border around an image and saves it as originalFilename_extended.png. iPhone color profiles are preserved to prevent a washed-out image appearance.
+- Sometimes the desired part of the image is near one side, or a near-complete rectangular image is desired. Adding a black border allows **CircleCapture.py** to select the portion you desire.
+
+Running the python file or its *.exe with a -h or --help parameter gives the following usage information.<br>
+```
+usage: expand_pic {--percent #} image_file
+
+Pads a picture with black border of size percent of original image
+ writes to *.png with same filename with _extend added.
+
+positional arguments:
+  image_file            path to image file to expand
+
+options:
+  -h, --help            show this help message and exit
+  -prcnt, --percent PERCENT
+                        optional percent padding on each side; default 10
+
+Example:
+python expand_pic.py --percent 20 "D:\path-to-image\filename.jpg"
+```
 
 ## CircleCapture.py
 [Top](#tools-\--circlecapturepy-and-circledirectorpy "Top")<br>
