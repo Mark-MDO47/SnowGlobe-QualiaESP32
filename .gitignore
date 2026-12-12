@@ -222,5 +222,5 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
  
-# MDO Nuitk build files
- 
+# MDO Nuitka build files
+*.dist
