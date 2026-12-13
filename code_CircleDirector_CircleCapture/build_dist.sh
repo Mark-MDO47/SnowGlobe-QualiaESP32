@@ -23,6 +23,7 @@ if [[ "${line}" == "Yes" ]]; then
   cp -p README.md CircleCapture.dist
   cp -p CircleCapture.py CircleCapture.dist
   cp -p CircleDirector.py CircleCapture.dist
+  cp -p expand_pic.py CircleCapture.dist
   echo " " >> CircleCapture.dist/README.md
   echo "git tag ${mytag}" >> CircleCapture.dist/README.md
   echo " " >> CircleCapture.dist/README.md
