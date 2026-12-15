@@ -123,6 +123,8 @@ I made **mdo_** versions of the Adafruit examples **qualia_paint.py** and **tabl
 
 As we shall see, **mdo_qualia_paint.py** was then changed to operate as **mdo_2.1_round_ornament.py** and **mdo_2.8_round_ornament.py**.
 
+Also, **mdo_tablegen.py** was incorporated into the tool **CircleCapture.py**.
+
 ## Software Changes
 [Top](#snowglobe\-qualiaesp32 "Top")<br>
 Following is a description of the modifications from **mdo_qualia_paint.py** to **mdo_2.1_round_ornament.py** and **mdo_2.8_round_ornament.py**.
