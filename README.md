@@ -306,4 +306,4 @@ This means I can use the 2.8 inch display by changing one line. All the initiali
 **THE HARD WAY**<BR>
 This requires specific setup; see example here (I later found easier ways to do this - see above)
 - https://learn.adafruit.com/adafruit-qualia-esp32-s3-for-rgb666-displays/qualia-rgb666-with-tl028wvc01-2-8-round-display
-- The above is maybe out of date with latest Circuitpython libraries. It led me down the rabbit hole for about a week.
+- This method is maybe out of date with latest Circuitpython libraries. It led me down the rabbit hole for about a week.
