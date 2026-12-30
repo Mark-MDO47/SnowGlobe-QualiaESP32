@@ -209,7 +209,7 @@ Note: even though the **GO BIG** display itself is 2.1 inch there is some device
 | GO BIGGER 2.8 Hardware | Description | URL |
 | --- | --- | --- |
 | Qualia ESP32-S3 RBG-666 40p TFT | Special TFT ESP32-S3 board | https://www.adafruit.com/product/5800 |
-| 2.8 inch 480x480 Cap Display | TFT round display 2.8" | https://www.adafruit.com/product/5852Do NOT remove plastic cover on display connector |
+| 2.8 inch 480x480 Cap Display | TFT round display 2.8" | https://www.adafruit.com/product/5852<br>Do NOT remove plastic cover on display connector |
 | Clear Fillable Ornaments Balls 90mm | 90,80,70mm plastic DIY ornament 24Pack | https://www.amazon.com/dp/B0FQJL6NLH |
 | USB C Charger Block, Dual Port Type C Wall Charger Fast Charging 20W Power Adapter Cube (note: also has USB-A output) | USB charger | https://www.amazon.com/dp/B0CPSBD68W?th=1 |
 | Option-A: Itramax Micro USB Extension Cable 20FT 2Pack (note: flat cable USB-A to USB-C) | USB cable | https://www.amazon.com/dp/B0DFPPSPTW |
