@@ -4,7 +4,11 @@ I decided to make a bigger version of the Circuit Playground TFT Gizmo Snow Glob
 - https://learn.adafruit.com/circuit-playground-tft-gizmo-snow-globe/
 - My version https://github.com/Mark-MDO47/SnowGlobe-TFT-Gizmo
 
-This bigger version uses the Adafruit Qualia ESP32-S3 and comes in two sizes
+Current Software versions:
+- V1.1.0 (soon to be V2.0.0)
+- ToolsV0.9.2
+
+This bigger version of the SnowGlobe uses the Adafruit Qualia ESP32-S3 and comes in two sizes
 - **GO BIG** uses the round 2.1" 480x480 TFT display. I used the touchscreen version since that was what I had in the spare parts bin.
 - **GO BIGGER** uses the round 2.8" 480x480 TFT display. This one is not a touchscreen version since in this application we cannot touch the screen. Also it uses a different display controller than the 2.1" so requires a slightly different program.
 
@@ -133,7 +137,7 @@ Following is a description of the modifications from **mdo_qualia_paint.py** to 
 
 ### New Approach Needed for CircuitPython 11
 [Top](#snowglobe\-qualiaesp32 "Top")<br>
-I had been using an older version of CircuitPython and just (2026-12-31 tried to setup a Qualia ESP32-S3 with CircuitPython 11 and there is not enough room for very many pictures. It used to hold 20.
+I had been using an older version of CircuitPython and just (2026-12-31) tried to setup a Qualia ESP32-S3 with CircuitPython 11.0.1 and there is not enough room for very many pictures. It used to hold 20.
 
 I need  to cut down on the libraries that get copied onto the board. Two options:
 - Prune unnecessary lib files (which will need re-examination each new CircuitPython version).
