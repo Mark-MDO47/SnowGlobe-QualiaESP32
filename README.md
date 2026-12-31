@@ -130,6 +130,14 @@ Also, **mdo_tablegen.py** was incorporated into the tool **CircleCapture.py**.
 Following is a description of the modifications from **mdo_qualia_paint.py** to **mdo_2.1_round_ornament.py** and **mdo_2.8_round_ornament.py**.
 - It also has a short description of the modifications from **tablegen.py** to **mdo_tablegen.py**
 
+### New Approach Needed for CircuitPython 11
+[Top](#snowglobe\-qualiaesp32 "Top")<br>
+I had been using an older version of CircuitPython and just tried to setup a Qualia ESP32-S3 with CircuitPython 11 and there is not enough room for many pictures.
+
+I will try  to cut down on the libraries I copy onto the board. I must decide between pruning unnecessary lib files (which will need re-examination each new CircuitPython version) or a dramatic change to the code.
+
+I will start with an attempt on dramatic changes. More to come...
+
 ### Image File Format
 [Top](#snowglobe\-qualiaesp32 "Top")<br>
 When I started on **mdo_qualia_paint.py** I used **mdo_tablegen.py** to read an image file (.bmp, .png, .jpg) and create the C-language ***.h** file for the 16-bit RBG 565 format, then read that *.h file in **mdo_qualia_paint.py** and convert it at runtime to binary on the board. This took about 2.5 minutes to boot **mdo_qualia_paint.py** even after cropping the left 1/3 of the picture that is used for its controls.
