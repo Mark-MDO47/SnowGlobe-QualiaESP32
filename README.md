@@ -5,7 +5,7 @@ I decided to make a bigger version of the Circuit Playground TFT Gizmo Snow Glob
 - My version https://github.com/Mark-MDO47/SnowGlobe-TFT-Gizmo
 
 Current Software versions:
-- V1.1.0 (soon to be V2.0.0)
+- V2.0.0
 - ToolsV0.9.2
 
 This bigger version of the SnowGlobe uses the Adafruit Qualia ESP32-S3 and comes in two sizes
