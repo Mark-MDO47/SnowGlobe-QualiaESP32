@@ -235,6 +235,9 @@ With a short USB cable, the physical affects of connecting and disconnecting are
 [Top](#snowglobe\-qualiaesp32 "Top")<br>
 Here is how to configure the Qualia ESP32-S3 for Circuit Python<br>
 
+**NOTE: CHANGES COMING TO STEP 4**<BR>
+The number and size of libraries for CircuitPython keep growing. As ov CircuitPython version 11 I will need to take action to make more space for the data files.
+
 | Step | Description | URL |
 | --- | --- | --- |
 | 1 | Factory Reset [1] [2] | https://learn.adafruit.com/adafruit-qualia-esp32-s3-for-rgb666-displays/factory-reset<br>https://github.com/adafruit/Adafruit-Qualia-S3-RGB666-PCB/tree/main/factory-reset<br><br>Most general way is WebSerial using the *.bin |
