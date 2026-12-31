@@ -30,6 +30,7 @@ This bigger version uses the Adafruit Qualia ESP32-S3 and comes in two sizes
 * [Software Parts List](#software-parts-list "Software Parts List")
 * [Software Starting Point - qualia_paint.py and tablegen.py](#software-starting-point-\--qualia_paintpy-and-tablegenpy "Software Starting Point - qualia_paint.py and tablegen.py")
 * [Software Changes](#software-changes "Software Changes")
+  * [New Approach Needed for CircuitPython 11](#new-approach-needed-for-circuitpython-11 "New Approach Needed for CircuitPython 11")
   * [Image File Format](#image-file-format "Image File Format")
   * [Overall Organization](#overall-organization "Overall Organization")
   * [Performance](#performance "Performance")
