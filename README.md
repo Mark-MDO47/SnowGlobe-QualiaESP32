@@ -129,15 +129,22 @@ Also, **mdo_tablegen.py** was incorporated into the tool **CircleCapture.py**.
 ## Software Changes
 [Top](#snowglobe\-qualiaesp32 "Top")<br>
 Following is a description of the modifications from **mdo_qualia_paint.py** to **mdo_2.1_round_ornament.py** and **mdo_2.8_round_ornament.py**.
-- It also has a short description of the modifications from **tablegen.py** to **mdo_tablegen.py**
+- It also has a short description of the modifications from **tablegen.py** to **mdo)_tablegen.py**
 
 ### New Approach Needed for CircuitPython 11
 [Top](#snowglobe\-qualiaesp32 "Top")<br>
-I had been using an older version of CircuitPython and just tried to setup a Qualia ESP32-S3 with CircuitPython 11 and there is not enough room for many pictures.
+I had been using an older version of CircuitPython and just (2026-12-31 tried to setup a Qualia ESP32-S3 with CircuitPython 11 and there is not enough room for very many pictures. It used to hold 20.
 
-I will try  to cut down on the libraries I copy onto the board. I must decide between pruning unnecessary lib files (which will need re-examination each new CircuitPython version) or a dramatic change to the code.
+I need  to cut down on the libraries that get copied onto the board. Two options:
+- Prune unnecessary lib files (which will need re-examination each new CircuitPython version).
+- Make a dramatic change to the code. This method might allow copying ZERO libraries to the llb folder.
 
-I will start with an attempt on dramatic changes. More to come...
+With the help of my good friend the AI/SI Gemini, the code changes were not as severe as I thought.<br>
+The new version copies NO ibraries to the llb folder, and allows storing 26 images with CircuitPython version 11.0.1.<br>
+As before, there is a one-line difference between the 2.1 inch and 2.8 inch version.
+
+This new version of the SnowGlobe-QualiaESP32 will be V2.0.0.
+- The 2.1 inch version of the code will probably not get updated after V2.0.0. My plan is to implement PWN control of display brightness, and this will require some hardware mods to the QualiaESP32 board that could allow damage to the 2.1 inch display since that display cannot handle as much current to the LCD light.
 
 ### Image File Format
 [Top](#snowglobe\-qualiaesp32 "Top")<br>
@@ -236,14 +243,15 @@ With a short USB cable, the physical affects of connecting and disconnecting are
 Here is how to configure the Qualia ESP32-S3 for Circuit Python<br>
 
 **NOTE: CHANGES COMING TO STEP 4**<BR>
-The number and size of libraries for CircuitPython keep growing. As ov CircuitPython version 11 I will need to take action to make more space for the data files.
+The number and size of libraries for CircuitPython keep growing. As of CircuitPython version 11 I changed the SnowGlobe-QualiaESP32 code to make more space for the data files; it now runs with an empty lib directory and can hold 26 images with CircuitPython version 11.0.1.
 
 | Step | Description | URL |
 | --- | --- | --- |
 | 1 | Factory Reset [1] [2] | https://learn.adafruit.com/adafruit-qualia-esp32-s3-for-rgb666-displays/factory-reset<br>https://github.com/adafruit/Adafruit-Qualia-S3-RGB666-PCB/tree/main/factory-reset<br><br>Most general way is WebSerial using the *.bin |
 | 2 | FW Update [2]<br> A.K.A Tiny UF2 reload | https://learn.adafruit.com/adafruit-qualia-esp32-s3-for-rgb666-displays/factory-reset<br>&nbsp;&nbsp;&nbsp;&nbsp;Search for OPEN INSTALLER Method for UF2 Bootloader Installation<br><br> Again WebSerial is your friend using the *.bin |
 | 3 | Install CircuitPython | https://learn.adafruit.com/adafruit-qualia-esp32-s3-for-rgb666-displays/circuitpython-display-setup<br>https://circuitpython.org/board/adafruit_qualia_s3_rgb666/<br><br>You should be able to copy the *.uf2 onto the "TFT_S3BOOT" disk |
-| 4 | Install Library Bundle [3] | https://docs.circuitpython.org/projects/qualia/en/latest/<br>https://learn.adafruit.com/adafruit-qualia-esp32-s3-for-rgb666-displays/circuitpython-libraries<br>https://circuitpython.org/libraries<br><br>Copy the contents of the lib directory to the lib directory on the "CIRCUITPY" disk |
+| NO LONGER NEEDED | NO LONGER NEEDED | NO LONGER NEEDED |
+| NO STEP 4 | Install Library Bundle [3] | https://docs.circuitpython.org/projects/qualia/en/latest/<br>https://learn.adafruit.com/adafruit-qualia-esp32-s3-for-rgb666-displays/circuitpython-libraries<br>https://circuitpython.org/libraries<br><br>Copy the contents of the lib directory to the lib directory on the "CIRCUITPY" disk |
 
 Note [1]
 - Be aware that the "learn" for factory reset says "The Qualia ESP32-S3 microcontroller ships running a circular rainbow gradient example for the round 480x480 display". They are talking about a display such as the 2.1 inch round using the TL021WVC02CT-B1323 controller, not the 2.8 inch round using the TL028WVC01-B1621A controller.
@@ -253,9 +261,8 @@ Note [2]
   - https://adafruit.github.io/Adafruit_WebSerial_ESPTool/
 
 Note [3]
-- After copying entire Adafruit bundle into /lib, there is room for 20 image 480x480 *.bin files in the pix directory.
-- If there are 20 *.bin files there and you try to over-write, it will say not enough room. In that case you must delete the file you are going to over-write first, then copy.
-  - If you want to trim the **lib** directory you can search it for libraries that you could delete but still have the code run. I didn't bother.
+- After Version 2.0.0 of the SnowGlobe code, we don't copy anything into /lib and there is room for 26 image 480x480 *.bin files in the pix directory.
+- If there are 26 *.bin files there and you try to over-write one of the files, it will say not enough room. In that case you must delete the file you are going to over-write first, then copy.
 
 ### Things to Know
 | To Know | Where |
