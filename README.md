@@ -4,13 +4,13 @@ I decided to make a bigger version of the Circuit Playground TFT Gizmo Snow Glob
 - https://learn.adafruit.com/circuit-playground-tft-gizmo-snow-globe/
 - My version https://github.com/Mark-MDO47/SnowGlobe-TFT-Gizmo
 
-Current Software versions:
-- V2.0.0
-- ToolsV0.9.2
-
 This bigger version of the SnowGlobe uses the Adafruit Qualia ESP32-S3 and comes in two sizes
 - **GO BIG** uses the round 2.1" 480x480 TFT display. I used the touchscreen version since that was what I had in the spare parts bin.
 - **GO BIGGER** uses the round 2.8" 480x480 TFT display. This one is not a touchscreen version since in this application we cannot touch the screen. Also it uses a different display controller than the 2.1" so requires a slightly different program.
+
+Current Software versions for the round 2.1" and 2.8" display
+- V2.0.0
+- ToolsV0.9.2
 
 | 2.1 display on the table | 2.8 display on table | 2.1 display on the tree |
 | --- | --- | --- |
