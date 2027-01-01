@@ -316,7 +316,7 @@ Should probably set the following in **settings.toml** file; enclose strings wit
 ### 2.8 inch Display
 [Top](#snowglobe\-qualiaesp32 "Top")<br>
 **THE EASY WAY**<br>
-As usual, there is a downside to every every easy path. If you use this method (as I did before version V2.0.0) then the libraries copied to the /lib directory limit the number of images that can be stored.
+As usual, there is a downside to every easy path. If you use this method (as I did before version V2.0.0) then the libraries copied to the /lib directory limit the number of images that can be stored.
 
 Still this method might be useful for projects that don't need the space for data files.
 
