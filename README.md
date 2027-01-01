@@ -281,7 +281,7 @@ I am following instructions here
 
 I am using the latest *.uf2 from https://circuitpython.org/board/adafruit_qualia_s3_rgb666/
 - Choose your board from https://circuitpython.org/downloads to get latest download
-- I put the entire library into the ESP32-S3
+- I no longer need to copy any library files to the ESP32-S3 /lib directory
 
 Somehow my ESP32-S3 did not respond to a double-tap on reset, so I did a factory reset and reloaded the UF2 bootloader. I followed the instructions here and it worked the first time.
 - https://learn.adafruit.com/adafruit-qualia-esp32-s3-for-rgb666-displays/install-uf2-bootloader
@@ -291,6 +291,8 @@ Looks like sometimes I need to reset after saving new code MU.
 
 ### CircUp tool for libraries
 [Top](#snowglobe\-qualiaesp32 "Top")<br>
+
+**NO LONGER NEEDED SINCE V2.0.0** but still may be of interest.
 
 https://learn.adafruit.com/adafruit-qualia-esp32-s3-for-rgb666-displays/circuitpython-libraries
 
@@ -314,6 +316,10 @@ Should probably set the following in **settings.toml** file; enclose strings wit
 ### 2.8 inch Display
 [Top](#snowglobe\-qualiaesp32 "Top")<br>
 **THE EASY WAY**<br>
+As usual, there is a downside to every every easy path. If you use this method (as I did before version V2.0.0) then the libraries copied to the /lib directory limit the number of images that can be stored.
+
+Still this method might be useful for projects that don't need the space for data files.
+
 There is an example pointed to below that shows that ROUND28 is now an available option to Qualia (search for **ROUND28** or **Wed Nov 06, 2024 10:06 am** by adafruit_support_carter
 - https://forums.adafruit.com/viewtopic.php?p=1034614&hilit=tl028wvc01+2.8+480x480#p1034614
 
@@ -327,6 +333,7 @@ This means I can use the 2.8 inch display by changing one line. All the initiali
 ```
 
 **THE HARD WAY**<BR>
-This requires specific setup; see example here (I later found easier ways to do this - see above)
-- https://learn.adafruit.com/adafruit-qualia-esp32-s3-for-rgb666-displays/qualia-rgb666-with-tl028wvc01-2-8-round-display
-- This method is maybe out of date with latest Circuitpython libraries. It led me down the rabbit hole for about a week.
+As of version V2.0.0, the initialization sequences for the 2.1 and 2.8 inch round displays are copied into the code and no library files are needed in the /lib directory. This allows storage for 26 images.
+
+See the source code comments in the code_GO_BIG_2.1 and code_GO_BIG_2.8 directories for details of how this was done.
+
