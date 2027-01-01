@@ -149,6 +149,7 @@ As before, there is a one-line difference between the 2.1 inch and 2.8 inch vers
 
 This new version of the SnowGlobe-QualiaESP32 will be V2.0.0.
 - The 2.1 inch version of the code will probably not get updated after V2.0.0. My plan is to implement PWN control of display brightness, and this will require some hardware mods to the QualiaESP32 board that could allow damage to the 2.1 inch display since that display cannot handle as much current to the LCD light.
+- 
 
 ### Image File Format
 [Top](#snowglobe\-qualiaesp32 "Top")<br>
